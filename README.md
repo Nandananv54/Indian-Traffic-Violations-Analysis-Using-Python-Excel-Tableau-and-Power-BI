@@ -1,0 +1,2 @@
+# Indian-Traffic-Violations-Analysis-Using-Python-Excel-Tableau-and-Power-BI
+Indian Traffic Violations Analysis using Python, Excel, Tableau, and Power BI to identify Pattern in traffic violations, driver behavior, and road safety trends. Performed data cleaning, analysis, and dashboard creation to visualize insights such as violation frequency, fine amounts, payment methods, and location-wise traffic violation trends.
